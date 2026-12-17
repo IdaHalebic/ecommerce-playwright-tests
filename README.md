@@ -19,7 +19,7 @@ API tests cover the [JSONPlaceholder](https://jsonplaceholder.typicode.com/) RES
 - **Homepage**: page loads and login form is visible
 - **Login**: valid login, wrong password, locked out user, empty fields
 - **Products**: product count, default order, sorting by name and price
-- **Cart**: add product, cart badge, remove product, continue shopping
+- **Cart**: add product, cart badge, remove product, continue shopping, data-driven test for all 6 products
 - **Checkout**: successful purchase, required field validation
 - **Problem user (known bugs)**: broken product images, sorting not working, checkout form bug (documented with `test.fail()`)
 

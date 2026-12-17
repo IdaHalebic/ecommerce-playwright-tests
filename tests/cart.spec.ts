@@ -36,3 +36,27 @@ test.describe('Cart', () => {
     await expect(inventoryPage.page).toHaveURL(/inventory/)
   })
 })
+
+const allProducts = [
+  'Sauce Labs Backpack',
+  'Sauce Labs Bike Light',
+  'Sauce Labs Bolt T-Shirt',
+  'Sauce Labs Fleece Jacket',
+  'Sauce Labs Onesie',
+  'Test.allTheThings() T-Shirt (Red)',
+]
+
+test.describe('Cart - every product can be added', () => {
+  for (const productName of allProducts) {
+    test(`add "${productName}" to cart`, async ({
+      inventoryPage,
+      cartPage,
+    }) => {
+      await inventoryPage.addToCart(productName)
+      await expect(inventoryPage.cartBadge).toHaveText('1')
+
+      await inventoryPage.openCart()
+      await expect(cartPage.itemName).toHaveText(productName)
+    })
+  }
+})
