@@ -1,0 +1,19 @@
+{
+  "name": "ecommerce-playwright-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "Ida Halebić",
+  "license": "ISC",
+  "description": "E2E test automation for an e-commerce web app using Playwright and TypeScript",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
