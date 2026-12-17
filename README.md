@@ -11,6 +11,8 @@ API tests cover the [JSONPlaceholder](https://jsonplaceholder.typicode.com/) RES
 - TypeScript
 - Page Object Model
 - Custom fixtures
+- Authentication with `storageState` (log in once, reuse session in all tests)
+- Visual regression testing
 
 ## Test coverage
 

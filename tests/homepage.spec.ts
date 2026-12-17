@@ -1,6 +1,8 @@
 import { test, expect } from '../fixtures/fixtures'
 
 test.describe('Homepage', () => {
+  test.use({ storageState: { cookies: [], origins: [] } })
+
   test('page opens and shows login form', async ({ page, loginPage }) => {
     await loginPage.goto()
 

@@ -5,6 +5,8 @@ import { users } from '../test-data/users'
 const product = 'Sauce Labs Backpack'
 
 test.describe('Problem user - known bugs', () => {
+  test.use({ storageState: { cookies: [], origins: [] } })
+
   let inventoryPage: InventoryPage
 
   test.beforeEach(async ({ page, loginPage }) => {

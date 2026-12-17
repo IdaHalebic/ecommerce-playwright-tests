@@ -3,7 +3,6 @@ import { LoginPage } from '../pages/LoginPage'
 import { InventoryPage } from '../pages/InventoryPage'
 import { CartPage } from '../pages/CartPage'
 import { CheckoutPage } from '../pages/CheckoutPage'
-import { users } from '../test-data/users'
 
 type MyFixtures = {
   loginPage: LoginPage
@@ -17,9 +16,8 @@ export const test = base.extend<MyFixtures>({
     await use(new LoginPage(page))
   },
 
-  inventoryPage: async ({ page, loginPage }, use) => {
-    await loginPage.goto()
-    await loginPage.login(users.standard.username, users.standard.password)
+  inventoryPage: async ({ page }, use) => {
+    await page.goto('/inventory.html')
     await use(new InventoryPage(page))
   },
 

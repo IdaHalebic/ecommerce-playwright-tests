@@ -2,6 +2,8 @@ import { test, expect } from '../fixtures/fixtures'
 import { users } from '../test-data/users'
 
 test.describe('Login', () => {
+  test.use({ storageState: { cookies: [], origins: [] } })
+
   test.beforeEach(async ({ loginPage }) => {
     await loginPage.goto()
   })
